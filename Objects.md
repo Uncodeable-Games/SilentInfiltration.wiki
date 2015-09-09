@@ -1,11 +1,11 @@
 ## Normal Items
 ### Door
-**Description:**
+**Description:**  
 A simple Door.
 
-**Model:**
+**Model:**  
 
-**Interactions:**
+**Interactions:**  
 > * open
 > * lock
 > * unlock
@@ -13,32 +13,32 @@ A simple Door.
 > * look through keyhole
 
 ### Chair
-**Description:**
+**Description:**  
 A simple chair.
 
-**Model:**
+**Model:**  
 
-**Interactions:**
+**Interactions:**  
 > * Sit
 > * Push
 > * Move
 
 ### Table
-**Description**
+**Description**  
 A simple Table.
 
-**Model:**
+**Model:**  
 
-**Interactions:**
+**Interactions:**  
 > * Push
 
 ## Forbidden Items
 ### Firealarm
-**Description**
+**Description**  
 I don't think there will be a fire alarm.
 
-**Model**
+**Model**  
 
-**Interactions**
+**Interactions**  
 > * Trigger
 > * Disable
