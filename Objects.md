@@ -39,8 +39,6 @@ A simple Table.
 **Interactions:**  
 > * Push
 
-***
-
 ## Forbidden Items
 
 ***
