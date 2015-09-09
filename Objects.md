@@ -1,33 +1,33 @@
 # Normal Items
-## Door
-### Description:
+### Door
+**Description:**
 A simple Door.
 
-### Model:
+**Model:**
 
-### Interactions:
+**Interactions:**
 > * open
 > * lock
 > * unlock
 > * smash open
 > * look through keyhole
 
-## Chair
-### Description:
+### Chair
+**Description:**
 A simple chair.
 
-### Model:
+**Model:**
 
-### Interactions:
+**Interactions:**
 > * Sit
 > * Push
 > * Move
 
-## Table
-### Description
+### Table
+**Description**
 A simple Table.
 
-### Model:
+**Model:**
 
-### Interactions:
+**Interactions:**
 > * Push
