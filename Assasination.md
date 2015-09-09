@@ -1,1 +1,3 @@
 ## Possible Targets:
+
+## Possible Ways:
