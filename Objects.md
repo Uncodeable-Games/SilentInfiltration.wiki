@@ -12,6 +12,8 @@ A simple Door.
 > * smash open
 > * look through keyhole
 
+***
+
 ### Chair
 **Description:**  
 A simple chair.
@@ -22,6 +24,8 @@ A simple chair.
 > * Sit
 > * Push
 > * Move
+
+***
 
 ### Table
 **Description**  
