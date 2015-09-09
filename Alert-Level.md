@@ -26,6 +26,6 @@ A person possesses an illegal item and is seen or checked with it in a non-secur
 > * The item can be confiscated.
 
 ### Manipulating Objects
-A person manipulates a forbidden item (eg. firealarm).
+A person manipulates a [forbidden item](https://github.com/WildRumbleOrga/SilentInfiltration/wiki/Objects#forbidden-items) (eg. firealarm).
 > * the person has to pay a fee.
 > * the person can be put into custody if he's in a security area.
