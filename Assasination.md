@@ -1,9 +1,9 @@
 ## Possible Targets:
 ### Ivan Ivanovitch Ivanovsky
-**Description:  **
+**Description:**
 The most russian man ever. Has to be killed because of reasons.
 
-**Model:  **
+**Model:**
 
 
 ## Possible Ways:
