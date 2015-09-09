@@ -1,4 +1,4 @@
-# Normal Items
+## Normal Items
 ### Door
 **Description:**
 A simple Door.
@@ -32,4 +32,13 @@ A simple Table.
 **Interactions:**
 > * Push
 
-# Forbidden Items
+## Forbidden Items
+### Firealarm
+**Description**
+I don't think there will be a fire alarm.
+
+**Model**
+
+**Interactions**
+> * Trigger
+> * Disable
