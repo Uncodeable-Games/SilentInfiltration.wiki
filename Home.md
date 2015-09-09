@@ -2,6 +2,6 @@
 
 
 The first map is set in a hotel where important politicians are having a meeting/pressconference and some killers are trying to kill a [random chosen politican](https://github.com/WildRumbleOrga/SilentInfiltration/wiki/Assasination#possible-targets) while the security is trying to protect them.  
-For clarity and comprehensibility the will be just one floor.
+For clarity and comprehensibility there will be just one floor.
 
 
