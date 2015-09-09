@@ -1,4 +1,4 @@
-# Ways to spend:
-## Heroes:
+## Ways to spend:
+### Heroes:
 
-## Defender:
+### Defender:
