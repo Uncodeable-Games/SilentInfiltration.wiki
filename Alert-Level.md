@@ -7,13 +7,13 @@ Different crimes "unlock" different counter-measures for the defender.
 A Person walks into a security area without permission.
 > Person can be escorted out of the area.
 
-### Attacking another Person
+### Attacking another person/security guard
 A Person attacked another person.
 > * The weapon can be confiscated and the attacker can be put into custody.
 > * If the attack was lethal the attacker will be taken away by the police.
 
-A security guard sees a person attacking another person.
-> * If the attacker has a lethal weapon the SecurityGuard is allowed to shoot the attacker to protect the attacked person.
+A security guard sees a person attacking another person/security guard.
+> * If the attacker has a lethal weapon the security guard is allowed to shoot the attacker to protect the attacked person.
 > * If the attacker has a non-lethal weapon the attacker can be put into custody.
 > * If the outcome of the attack is deadly the attacker will be taken away by the police.
 
