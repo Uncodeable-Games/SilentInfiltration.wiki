@@ -1,5 +1,8 @@
 # Different Alert-Levels:
 
+These Alert-Levels will be added to persons (heroes or npcs) if they commit a crime and are seen by a security guard or are reported by other npcs to a security guard.  
+Different crimes "unlock" different counter-measures for the defender.
+
 ### Trespassing:
 A Person walks into a security area without permission.
 > Person can be escorted out of the area.
@@ -9,7 +12,7 @@ A Person attacked another person.
 > * The weapon can be confiscated and the attacker can be put into custody.
 > * If the attack was lethal the attacker will be taken away by the police.
 
-A SecurityGuard sees a person attacking another person.
+A security guard sees a person attacking another person.
 > * If the attacker has a lethal weapon the SecurityGuard is allowed to shoot the attacker to protect the attacked person.
 > * If the attacker has a non-lethal weapon the attacker can be put into custody.
 > * If the outcome of the attack is deadly the attacker will be taken away by the police.
