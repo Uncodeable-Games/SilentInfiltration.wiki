@@ -1,4 +1,4 @@
-## Normal Items
+## Normal Objects
 
 ***
 
@@ -39,7 +39,7 @@ A simple Table.
 **Interactions:**  
 > * Push
 
-## Forbidden Items
+## Forbidden Objects
 
 ***
 
