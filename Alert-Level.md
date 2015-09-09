@@ -1,15 +1,28 @@
 # Different Alert-Levels:
 
-## Trespassing:
+### Trespassing:
 A Person walks into a security area without permission.
 > Person can be escorted out of the area.
 
-## Attacking of another NPC
-###Attacking with a lethal weapon
-A Person attacks another person with a lethal weapon.
-> * The weapon can be confiscated and the attacker can be put into custody
+### Attacking another Person
+A Person attacked another person.
+> * The weapon can be confiscated and the attacker can be put into custody.
 > * If the attack was lethal the attacker will be taken away by the police.
 
-###Attacking with a non-lethal weapon
-A Person attacks another person with a non-lethal weapon.
->
+A SecurityGuard sees a person attacking another person.
+> * If the attacker has a lethal weapon the SecurityGuard is allowed to shoot the attacker to protect the attacked person.
+> * If the attacker has a non-lethal weapon the attacker can be put into custody.
+> * If the outcome of the attack is deadly the attacker will be taken away by the police.
+
+### Possesing illegal Items
+A person possesses an illegal item and is seen or checked with it in a security area.
+> * If the item is a lethal weapon the player can be put into custody.
+> * If the item is a non-lethal weapon the item can be confiscated.
+
+A person possesses an illegal item and is seen or checked with it in a non-security area.
+> * The item can be confiscated.
+
+### Manipulating Objects
+A person manipulates a forbidden item (eg. firealarm).
+> * the person has to pay a fee.
+> * the person can be put into custody if he's in a security area.
