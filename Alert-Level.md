@@ -2,6 +2,7 @@
 
 Every person has a alert-level, which increases when caught or reported commiting a crime. Once the alert-level reaches specific levels the defender can use more and more countermeasures.
 In Addition there're different countermeasures the defender can do tied to the crime commited, eg. for trespassing.
+The AlertLevel decreases every 30 sec (-5 AlertLevel)
 
 ## Crimes:
 ### Trespassing:
