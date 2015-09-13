@@ -5,6 +5,9 @@ In Addition there're different countermeasures the defender can do tied to the c
 The AlertLevel decreases every 30 sec (-5 AlertLevel)
 
 ## Crimes:
+
+***
+
 ### Trespassing:
 A Person walks into a security area without permission.  
 **+ 10 Alert Level**  
@@ -41,6 +44,11 @@ A person manipulates a [forbidden item](https://github.com/WildRumbleOrga/Silent
 **+ 30 Alert Level**  
 
 
+***
+
+***
+
+
 ## Countermeasures:
 **AlertLevel 0-9:**
 > * Person can pay a fee to reset AlertLevel (just availabe if AlertLevel is under 10)  
@@ -56,3 +64,4 @@ A person manipulates a [forbidden item](https://github.com/WildRumbleOrga/Silent
 
 **AlertLevel 100:**
 > * Police will try to put the person into prison
+***
