@@ -53,10 +53,10 @@ A person manipulates a [forbidden item](https://github.com/WildRumbleOrga/Silent
 **AlertLevel 0-9:**
 > * Person can pay a fee to reset AlertLevel (just availabe if AlertLevel is under 10)  
 
-**AlertLevel 10-59**
+**AlertLevel 10-49**
 > * Person can be escorted out of the house. Every area is now a security area for that person.
 
-**AlertLevel 60-79:**
+**AlertLevel 50-79:**
 > * Person can be held as captive
 
 **AlertLevel 80-99:**
@@ -64,4 +64,3 @@ A person manipulates a [forbidden item](https://github.com/WildRumbleOrga/Silent
 
 **AlertLevel 100:**
 > * Police will try to put the person into prison
-***
