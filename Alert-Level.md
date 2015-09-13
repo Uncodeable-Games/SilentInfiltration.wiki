@@ -1,31 +1,44 @@
-# Different Alert-Levels:
+# Alert-Level:
 
-These Alert-Levels will be added to persons (heroes or npcs) if they commit a crime and are seen by a security guard or are reported by other npcs to a security guard.  
-Different crimes "unlock" different counter-measures for the defender.
+Every person has a alert-level, which increases when caught or reported commiting a crime. Once the alert-level reaches specific levels the defender can use more and more countermeasures.
+In Addition there're different countermeasures the defender can do tied to the crime commited, eg. for trespassing.
 
+## Crimes:
 ### Trespassing:
-A Person walks into a security area without permission.
-> Person can be escorted out of the area.
+A Person walks into a security area without permission.  
+**+ 10 Alert Level**  
+> Person can be escorted out of the area.  
 
-### Attacking another person/security guard
-A Person attacked another person.
-> * The weapon can be confiscated and the attacker can be put into custody.
-> * If the attack was lethal the attacker will be taken away by the police.
+### Attacking another person/security guard  
+A Person attacked another person.  
+**+ 50 Alert Level**  
+> * The weapon can be confiscated.  
 
-A security guard sees a person attacking another person/security guard.
-> * If the attacker has a lethal weapon the security guard is allowed to shoot the attacker to protect the attacked person.
-> * If the attacker has a non-lethal weapon the attacker can be put into custody.
-> * If the outcome of the attack is deadly the attacker will be taken away by the police.
+A security guard sees a person attacking another person/security guard.  
+**+ 100 Alert Level**  
+> * The weapon can be confiscated.  
 
-### Possesing illegal Items
-A person possesses an illegal item and is seen or checked with it in a security area.
-> * If the item is a lethal weapon the player can be put into custody.
-> * If the item is a non-lethal weapon the item can be confiscated.
+### Possesing illegal Items  
+A person possesses an illegal item and is seen or checked with it in a security area.  
+**+ 30 Alert Level if the item is a non-lethal item**  
+**+ 60 Alert Level if the item is a lethal item**  
+> * The item can be confiscated.  
 
-A person possesses an illegal item and is seen or checked with it in a non-security area.
-> * The item can be confiscated.
+A person possesses an illegal item and is seen or checked with it in a non-security area.  
+**+ 20 Alert Level if the item is a non-lethal item**  
+**+ 50 Alert Level if the item is a lethal item**  
+> * The item can be confiscated.  
 
-### Manipulating Objects
-A person manipulates a [forbidden item](https://github.com/WildRumbleOrga/SilentInfiltration/wiki/Objects#forbidden-items) (eg. firealarm).
-> * the person has to pay a fee.
-> * the person can be put into custody if he's in a security area.
+### Manipulating Objects  
+A person manipulates a [forbidden item](https://github.com/WildRumbleOrga/SilentInfiltration/wiki/Objects#forbidden-items) (eg. firealarm).  
+**+ 30 Alert Level**  
+
+## Countermeasures:
+**AlertLevel 10:**
+> * Person can pay a fee **-10 AlertLevel**  
+
+**AlertLevel 60:**
+> * Person can be held as captive
+
+**AlertLevel 100:**
+> * Police will try to put the person into prison
