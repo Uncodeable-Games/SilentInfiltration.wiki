@@ -15,9 +15,13 @@ A Person attacked another person.
 **+ 50 Alert Level**  
 > * The weapon can be confiscated.  
 
+***
+
 A security guard sees a person attacking another person/security guard.  
 **+ 100 Alert Level**  
 > * The weapon can be confiscated.  
+
+***
 
 ### Possesing illegal Items  
 A person possesses an illegal item and is seen or checked with it in a security area.  
@@ -25,10 +29,14 @@ A person possesses an illegal item and is seen or checked with it in a security 
 **+ 60 Alert Level if the item is a lethal item**  
 > * The item can be confiscated.  
 
+***
+
 A person possesses an illegal item and is seen or checked with it in a non-security area.  
 **+ 20 Alert Level if the item is a non-lethal item**  
 **+ 50 Alert Level if the item is a lethal item**  
 > * The item can be confiscated.  
+
+***
 
 ### Manipulating Objects  
 A person manipulates a [forbidden item](https://github.com/WildRumbleOrga/SilentInfiltration/wiki/Objects#forbidden-items) (eg. firealarm).  
