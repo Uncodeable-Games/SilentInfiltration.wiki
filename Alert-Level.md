@@ -33,12 +33,16 @@ A person possesses an illegal item and is seen or checked with it in a non-secur
 A person manipulates a [forbidden item](https://github.com/WildRumbleOrga/SilentInfiltration/wiki/Objects#forbidden-items) (eg. firealarm).  
 **+ 30 Alert Level**  
 
+
 ## Countermeasures:
 **AlertLevel 10:**
 > * Person can pay a fee **-10 AlertLevel**  
 
 **AlertLevel 60:**
 > * Person can be held as captive
+
+**AlertLevel 80:**
+> * Person can be shot at
 
 **AlertLevel 100:**
 > * Police will try to put the person into prison
