@@ -24,12 +24,12 @@ A Person disobeys orders from a security guard
 
 ### Attacking another person/security guard  
 A Person attacked another person.  
-**+ 30 Alert Level if the weapon is non-lethal**
-**+ 50 Alert Level if the weapon is lethal** 
+**+ 30 Alert Level if the weapon is non-lethal**  
+**+ 50 Alert Level if the weapon is lethal**   
 > * The weapon can be confiscated.  
 
 A security guard sees a person attacking another person/security guard.  
-**+ 70 Alert Level if the weapon is non-lethal**
+**+ 70 Alert Level if the weapon is non-lethal**  
 **+ 100 Alert Level if the weapon is lethal**  
 > * The weapon can be confiscated.  
 
