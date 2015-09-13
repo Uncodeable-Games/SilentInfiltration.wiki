@@ -60,8 +60,10 @@ A person manipulates a [forbidden item](https://github.com/WildRumbleOrga/Silent
 **AlertLevel 1-9:**
 > * Person can pay a fee to reset AlertLevel (just availabe if AlertLevel is under 10)  
 
-**AlertLevel 10-49**
+**AlertLevel 10-29**
 > * Person can be searched without a reason.
+
+**AlertLevel 30-49**
 > * Person can be escorted out of the house. Every area is now a security area for that person.
 
 **AlertLevel 50-79:**
