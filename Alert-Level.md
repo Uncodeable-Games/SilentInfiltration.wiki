@@ -10,12 +10,12 @@ A Person walks into a security area without permission.
 **+ 10 Alert Level**  
 > Person can be escorted out of the area.  
 
+***
+
 ### Attacking another person/security guard  
 A Person attacked another person.  
 **+ 50 Alert Level**  
 > * The weapon can be confiscated.  
-
-***
 
 A security guard sees a person attacking another person/security guard.  
 **+ 100 Alert Level**  
@@ -28,8 +28,6 @@ A person possesses an illegal item and is seen or checked with it in a security 
 **+ 30 Alert Level if the item is a non-lethal item**  
 **+ 60 Alert Level if the item is a lethal item**  
 > * The item can be confiscated.  
-
-***
 
 A person possesses an illegal item and is seen or checked with it in a non-security area.  
 **+ 20 Alert Level if the item is a non-lethal item**  
