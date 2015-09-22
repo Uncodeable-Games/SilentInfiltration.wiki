@@ -24,3 +24,19 @@ Karl Ackerman is a german worldwar 1 veteran who fleed germany after he got accu
 > * Can smash doors
 
 ### Cons:
+
+
+## Ilsa Lund
+### Description:
+Ilsa Lund is a stunning black widow. After her husband, who was henchman for a mafia boss, showed her his world of business she was enamoured. While her husband was doing the dirty jobs for his boss Ilsa Lund started an affair with him. Bored by her husband and deifing his boss, she begged for the permit to kill her husband, but he was still to useful. After her husband failed to silence a witness, he woke up covered in blood and seeing his smiling wife before he fainted.
+
+**Hits: 2**
+
+### Pros:
+> * Can bewitch security guards
+> * Has a kife
+> * Has poision
+
+### Cons:
+> * Very weak
+> * Can't handle guns
